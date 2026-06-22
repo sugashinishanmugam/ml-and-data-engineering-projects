@@ -1,2 +1,3 @@
-# ml-and-data-engineering-projects
-Portfolio of Data Analysis, Data Engineering, and Machine Learning projects built using Python, Pandas, SQL, AWS, and Scikit-learn.
+Titanic Exploratory Data Analysis
+
+This project performs exploratory data analysis on the Titanic dataset using Python, Pandas, Matplotlib, and Seaborn. The analysis explores passenger demographics, survival patterns, and fare distributions through visualizations and statistical summaries.
